@@ -37,7 +37,7 @@ Source: the same page, [`reversed`](https://online.ts2009.com/mediaWiki/index.ph
 
 `rotation-permitted` is separate: it lets the bogie turn to follow the track.
 
-**Checked on the disc (Claude):** of the bogie entries whose `a.bog<N>` point was found,
+**Checked on the disc:** of the bogie entries whose `a.bog<N>` point was found,
 64 of 71 with `reversed 1` have that point already turned 180° about z, against 10 of 533
 with `reversed 0`. This matches the wiki. **Port:** the bogie is turned only by its
 point's rotation; `reversed` adds no turn (an earlier version wrongly added one).

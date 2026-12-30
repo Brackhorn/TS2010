@@ -1,7 +1,7 @@
 # What is publicly known about TS2009/TS2010 file formats and tools
 
 Research by Perplexity (Command Center teammate), consulted 2026-11-11; saved and summarised by
-Claude. Sources keep their stated scope: the official Content Creator's Guide (CCG) covers data
+us. Sources keep their stated scope: the official Content Creator's Guide (CCG) covers data
 "up to TRS2009-SP1"; pages on online.ts2009.com can include much later changes, so the host
 name alone does not make a page TS2009/TS2010 documentation. Public documentation describes
 **authoring and configuration**; it does not give the binary layouts this project decoded from

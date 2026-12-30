@@ -20,7 +20,7 @@ than by alpha channel" and a "128x128 24-bit tga" diffuse map. The legacy Blende
 guide maps "diffuse & alpha & reflection -> m.gloss", so adding alpha to reflective glass made
 it `m.gloss`. No TS2009/TS2010 post was found showing `m.reflect` diffuse alpha cutting holes.
 
-**Checked on the disc (Claude):** all 3,897 distinct `m.reflect` colour maps are fully
+**Checked on the disc:** all 3,897 distinct `m.reflect` colour maps are fully
 solid (3,893) or have smooth alpha (4); none looks like a cut-out. Of 401 sampled `m.gloss`
 colour maps, 277 have smooth alpha and 113 would pass the cut-out rule, which fits the
 "reflection mask" reading.

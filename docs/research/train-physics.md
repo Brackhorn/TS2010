@@ -1,7 +1,7 @@
 # Train physics: sources for the game's numbers
 
 Research by Perplexity (Command Center teammate), 2026-11-12; saved, converted and checked by
-Claude. Used by `src/sim/TrainPhysics` (the presets name their source in `source`).
+us. Used by `src/sim/TrainPhysics` (the presets name their source in `source`).
 
 ## Resistance: R = A + B v + C v² (N, v in m/s, total per vehicle or train)
 
