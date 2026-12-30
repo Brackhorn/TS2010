@@ -1,7 +1,7 @@
 # Material kinds: what the texture alpha means (documentation findings)
 
 Research by Perplexity (Command Center teammate), 2026-11-12; saved and checked against
-the disc by Claude. The pages are unversioned legacy documentation on the Trainz wiki, not
+the disc by us. The pages are unversioned legacy documentation on the Trainz wiki, not
 TS2010 build specifications, and they give texture roles, not the `MATL` slot numbers.
 
 | Kind | Diffuse alpha (quoted) | Source |
