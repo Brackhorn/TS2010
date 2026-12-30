@@ -8,7 +8,5 @@ compile_commands.json
 !testdata/ts2010/*.ja
 !testdata/ts2010/Builtin/*.ja
 
-# Temporary helper checkouts (Claude Code worktrees); never commit them.
-/.claude/worktrees/
 __pycache__/
 *.pyc
