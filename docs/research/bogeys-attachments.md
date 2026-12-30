@@ -1,7 +1,7 @@
 # Bogeys and mesh attachments: documentation findings
 
 Research by Perplexity (Command Center teammate), 2026-11-11; saved and checked
-against the disc by Claude. **Scope caveat:** the Trainz Wiki is maintained across
+against the disc by us. **Scope caveat:** the Trainz Wiki is maintained across
 releases, so a current page is not automatically evidence of exact TS2010
 behaviour. Nothing here is traced in `trainz.exe`.
 
